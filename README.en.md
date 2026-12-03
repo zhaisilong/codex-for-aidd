@@ -71,7 +71,7 @@ No one can build that taste for you. It is the starting point of this handbook.
 3. mamba/conda for the environment, uv for Python dependencies.
 4. One branch per task, small commits, read the diff yourself.
 5. Initialize in one session, then fork or start new; one session per feature block, hand over with `hand_off`; no model switching inside a session.
-6. With Pro $100+, run Extra high all the way; Ultra to start, Max for deep thought; Sol/Terra as workhorses, Astra rarely.
+6. With Pro $100+, run Extra high all the way; Ultra to start, Max for deep thought; Sol/Terra as everyday workhorses; for complex projects, Astra as the main session with Sol/Terra helpers.
 7. Ask before sending sensitive data, verify results yourself, and have the agent maintain the validation checklist.
 
 ## Contact

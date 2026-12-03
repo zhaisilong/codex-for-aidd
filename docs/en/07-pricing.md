@@ -8,7 +8,7 @@ ChatGPT Work / Codex standard usage rates, USD per 1M tokens.
 
 | Model | Input | Cached input | Output | Our take |
 |---|---|---|---|---|
-| GPT-6.2 Astra | $8.00 | $0.40 | $40.00 | Strongest and priciest; **only as a last resort** |
+| GPT-6.2 Astra | $8.00 | $0.40 | $40.00 | Strongest and priciest; worth it for the **main session of a complex project**, not recommended elsewhere |
 | GPT-6.2 Sol | $2.00 | $0.10 | $10.00 | **Workhorse** |
 | GPT-6.1 Sol | $2.00 | $0.10 | $10.00 | Workhorse (previous) |
 | GPT-6.1 Terra | $1.00 | $0.05 | $5.00 | **Workhorse**, cheaper; good for deployment and chores |
@@ -44,7 +44,7 @@ Plus suits light use; for batch automation use the API with a budget cap. Start 
 
 ## Spending less
 
-- Use Sol / Terra day to day; keep Astra for the hardest problems.
+- Use Sol / Terra day to day; keep Astra for the main session of a complex project and the hardest problems.
 - Reasoning depth is also cost; see [06](06-reasoning-and-models.md).
 - Tell it which files to look at; have it write a script for big files rather than reading them into the conversation.
 - Split tasks, one feature block per session, so context does not keep growing.

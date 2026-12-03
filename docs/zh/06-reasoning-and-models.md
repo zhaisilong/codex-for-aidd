@@ -49,7 +49,8 @@ Max 和 Ultra 在某些版本里需要先在设置中开启。默认值可在 `c
 
 ## 模型怎么选
 
-- 主力 **Sol / Terra**;**Astra 太贵**,Sol 反复失败、问题极难、出错代价极高时才用
-- Sol 就 Sol,Terra 就 Terra,别在同一个 session 里来回换
-- 一般直接用最新模型,价格差不多
+- 日常主力 **Sol / Terra**;**Astra 贵**,一般不推荐,问题极难、出错代价极高时才用
+- **例外:复杂的工程项目**,用最新的 Astra(如 6.2 Astra)当主 session 推进主进程,再配合多个 Sol / Terra 辅助 session 去完善、修补模块,见 [08](08-sessions-and-handoff.md)
+- Sol 就 Sol,Terra 就 Terra,Astra 就 Astra,别在同一个 session 里来回换
+- 同一档位里,直接用最新版本,价格差不多
 - 价目表见 [07](07-pricing.md)

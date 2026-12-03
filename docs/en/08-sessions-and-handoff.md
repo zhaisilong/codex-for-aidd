@@ -21,13 +21,23 @@ Multiple sessions are also a better speed-up than Fast: advance several blocks a
 **We do not recommend switching models inside one session**; it affects behavior and performance. Sol stays Sol, Terra stays Terra.
 To change model, change session.
 
-So **gradient use** happens across sessions:
+So **gradient use** happens across sessions (the example below is an ordinary project; see the next section for complex ones):
 
 | Stage | Session | Model |
 |---|---|---|
 | Start: quickly accumulate original code | Initialization session | Sol, Ultra |
 | Later feature work, refactoring | Fork or new | Sol, Extra high |
 | Deployment, GitHub updates and other chores | Separate new session | Terra |
+
+## Complex projects: Astra as main session, Sol / Terra as helpers
+
+For a more complex engineering project, we recommend the newest model, such as **6.2 Astra**, as the **main session** that drives the main process, avoiding model changes along the way.
+Pair it with several more ordinary models (6.2 Sol or Terra) as **helper sessions** to refine or patch the relevant modules.
+
+- **Main session**: holds the whole picture, the architecture and the main line. Costly, but worth it
+- **Helper sessions**: each owns one module, handling refinement and patching at good value
+
+Prices: see [07](07-pricing.md).
 
 ## Resuming: use it, but not for the long haul
 

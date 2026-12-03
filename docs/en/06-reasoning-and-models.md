@@ -49,7 +49,8 @@ Note: **do not switch models inside one session** (it affects behavior and perfo
 
 ## Choosing a model
 
-- Workhorses are **Sol / Terra**. **Astra is too expensive**: use it only when Sol keeps failing, the problem is extremely hard, or a mistake would be very costly
-- Sol stays Sol, Terra stays Terra; do not swap back and forth inside a session
-- Generally just use the newest model; prices are similar
+- Everyday workhorses are **Sol / Terra**. **Astra is expensive** and generally not recommended: use it only when the problem is extremely hard or a mistake would be very costly
+- **The exception is a complex engineering project**: use the newest Astra (such as 6.2 Astra) as the main session to drive the main process, with several Sol / Terra helper sessions to refine and patch modules; see [08](08-sessions-and-handoff.md)
+- Sol stays Sol, Terra stays Terra, Astra stays Astra; do not swap back and forth inside a session
+- Within a tier, just use the newest version; prices are similar
 - Price table: [07](07-pricing.md)

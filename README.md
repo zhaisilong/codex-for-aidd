@@ -71,7 +71,7 @@
 3. 环境用 mamba/conda,Python 依赖用 uv。
 4. 一个任务一个分支,小步提交,自己看 diff。
 5. 初始化在一个 session 里完成,之后 fork 或新开;一个功能模块一个 session,用 `hand_off` 交接;session 内不换模型。
-6. Pro $100 以上 Extra high 开到底;Ultra 开局,Max 深想;主力 Sol/Terra,少用 Astra。
+6. Pro $100 以上 Extra high 开到底;Ultra 开局,Max 深想;日常主力 Sol/Terra;复杂工程用 Astra 当主 session,Sol/Terra 做辅助。
 7. 敏感数据先问规定,结果自己核对,验证清单让 agent 维护。
 
 ## 联系

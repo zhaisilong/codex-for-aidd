@@ -21,13 +21,23 @@
 **不推荐在一个 session 里跨模型切换**,这会影响操作和性能。Sol 就 Sol,Terra 就 Terra。
 需要换模型,就换 session。
 
-所谓**梯度调用**,是跨 session 的:
+所谓**梯度调用**,是跨 session 的(下面是普通项目的例子,复杂工程见后一节):
 
 | 阶段 | Session | 模型 |
 |---|---|---|
 | 开局,快速积累原始代码 | 初始化 session | Sol,Ultra |
 | 后续功能开发、重构 | fork 或新开 | Sol,Extra high |
 | 部署、GitHub 更新等杂活 | 单独新开 | Terra |
+
+## 复杂工程:Astra 主 session,Sol / Terra 辅助
+
+对于复杂一点的工程项目,推荐用最新的模型,比如 **6.2 Astra**,作为**主 session** 来推进主进程,期间尽量不要换模型。
+再配合多个普通一点的模型(6.2 Sol 或 Terra)作为**辅助 session**,去完善或修补相关模块。
+
+- **主 session**:把握全局、架构和主线。贵,但值得
+- **辅助 session**:各管一个模块,负责完善、修补,性价比高
+
+价格见 [07](07-pricing.md)。
 
 ## 会话继承:用,但别用成长期
 
